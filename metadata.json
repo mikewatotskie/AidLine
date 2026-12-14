@@ -1,0 +1,6 @@
+{
+  "name": "AidLine",
+  "description": "Offline-first Philippine emergency response, clinical first-aid reference, 72-hour household disaster preparedness, and Gemini AI companion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
